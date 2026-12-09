@@ -1,0 +1,15 @@
+name: rocf_app
+description: ROCF 수기 채점 보조 (인터넷·API 키 불필요)
+publish_to: "none"
+version: 0.2.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.1.2
+
+flutter:
+  uses-material-design: true
